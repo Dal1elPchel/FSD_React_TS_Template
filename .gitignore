@@ -1,11 +1,39 @@
-/tmp
-/out-tsc
 
-/node_modules
+# Dependencies
+node_modules/
+
+# Build
+dist/
+dist-ssr/
+coverage/
+
+# Logs
+logs/
+*.log
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
-/.pnp
-.pnp.js
+pnpm-debug.log*
+lerna-debug.log*
 
-.vscode/*
+# Environment
+.env
+.env.*
+!.env.example
+
+# Local files
+*.local
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+!.vscode/extensions.json
+
+# OS
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
